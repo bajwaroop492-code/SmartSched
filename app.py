@@ -752,6 +752,7 @@ def dashboard():
             + "<a href='/timetable'>🗓 View Timetable</a>"
             + "<a href='/attendance'>✅ Manage Attendance</a>"
             + "<a href='/exams'>📝 View Examinations</a>"
+            + "<a href='/teachers'>🕐 Check Teacher Free Slots</a>"
             + "</div></div>"
             + "<a class='btn green' href='/seed'>✨ Load my real "
             "timetable</a>"
